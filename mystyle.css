@@ -1,0 +1,51 @@
+/*global*/
+body{
+    font-family: arial;
+    background-color: antiquewhite;
+}
+a{
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+}
+img{
+    max-width: 100%;
+}
+/*header*/
+.navigation{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav a{
+    margin-right: 20px;
+}
+
+/*dish-month*/
+.dish-month-container{
+    display: flex;
+}
+.dish-month-img{
+    width:50%;
+}
+.dish-month-text{
+    width: 50%;
+}
+.dish-price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.btn{
+    background-color: orange;
+    padding: 10px;
+}
+
+.dish-option{
+    border: 1px solid black;
+    margin-right: 20px;
+}
+
+.dish-options-container{
+    display: flex;
+}
